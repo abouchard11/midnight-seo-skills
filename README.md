@@ -1,6 +1,6 @@
-# midnight-seo-skills
+<h1 align="center">midnight-seo-skills</h1>
 
-Claude Code skill suite for running SEO operations across a portfolio of local-service and niche sites: auditing, topical mapping, link acquisition, local pack strategy, analytics wiring, rapid indexing, and AI-search citation/answer work (GEO + AEO).
+<p align="center"><b>Claude Code skill suite for running SEO operations across a portfolio of local-service and niche sites: auditing, topical mapping, link acquisition, local pack strategy, analytics wiring, rapid indexing, and AI-search citation/answer work (GEO + AEO).</b></p>
 
 Built and maintained by [Alex Bouchard](https://github.com/abouchard11) ([MidnightDev](https://midnightdev.dev)). Extracted from the skill set I run daily against my own portfolio; the working examples use Houston as the metro because that is where I operate. Swap in your own market via the configuration described below.
 
