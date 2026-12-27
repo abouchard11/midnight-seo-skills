@@ -85,3 +85,7 @@ Parts of the bottom-of-funnel approach were informed by Edward Sturm's publicly 
 ## Rights
 
 **Proprietary — all rights reserved. No license is granted by viewing or cloning this repository.** See [LICENSE](LICENSE). Paid single-seat commercial use: [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) after a $99 Stripe purchase.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
