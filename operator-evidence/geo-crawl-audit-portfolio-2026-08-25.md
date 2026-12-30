@@ -1,7 +1,7 @@
 # GEO Crawl Audit — 2026-08-25 vs 2026-08-07 Baseline
 
-> **[raw evidence — unpolished]** Operator dump from 2026-08-25. Buyer
-> chapter is `README.md` in this folder. Domain names, scores, and bot-block
+> **[raw evidence — unpolished]** Operator dump from 2026-08-25. The
+> readable version is `README.md` in this folder. Domain names, scores, and bot-block
 > rows are intentional. Contact PII stripped.
 
 # GEO Crawl Audit — 2026-08-25 vs 2026-08-07 Baseline

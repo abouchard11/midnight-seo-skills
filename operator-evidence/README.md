@@ -3,7 +3,7 @@
 This chapter is a real run, not a demo fixture. MidnightDev probed its own
 portfolio on **2026-08-25** (GEO crawl) and pulled **28-day GSC**
 (2026-07-10 → 2026-08-07). Domain names, scores, and bot-block evidence
-are left in on purpose — that is the selling point.
+are left in on purpose, so you can check the method against real sites.
 
 Contact PII was stripped. Internal operator map notes in the GSC dump
 are marked raw, not rewritten.

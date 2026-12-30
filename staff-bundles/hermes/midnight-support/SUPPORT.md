@@ -1,40 +1,30 @@
 # Support — Midnight GEO Pro Pack
 
-Email: **support@midnightdev.dev**
+The pack is free and comes as is. There is no paid support plan and no promised
+reply time.
 
-This is what a paid seat includes. Nothing else is implied.
+## Where to ask
 
-## Included
-
-- **Email support** from support@midnightdev.dev for questions on applying the
-  skills in this pack to your own properties.
-- **One clarification round per buyer.** One thread, one round of answers
-  after you have actually tried the skill. Not an ongoing retainer.
-- **Updates for 12 months** from the date on your Stripe receipt: you get
-  the next pack zips (same seat, same license) if a new version ships in
-  that window.
+- **Something in the pack is broken or wrong:** open an issue at
+  https://github.com/abouchard11/midnight-seo-skills/issues. Name the skill you
+  ran and paste its output or the error as text. Issues are public, so leave out
+  client names, keys, and anything else you would not publish.
+- **You are not sure how to start:** read `INSTALL.md` at the top of the pack.
 
 ## Not included
 
-- No site audits (we will not run `/geo`, `/geo-crawl`, or GSC against your
-  domain for you).
+- No site audits (we will not run `/geo`, `/geo-crawl`, or Search Console
+  against your domain for you).
 - No calls, screenshares, or Slack.
-- No custom skill writing, no implementation work, no “can you just look
-  at this URL.”
-- No ranking, citation, or traffic guarantees. These are operator
-  playbooks, not a service engagement.
+- No custom skill writing and no setup work.
+- No ranking, citation, or traffic guarantees. These are operator playbooks,
+  not a service engagement.
 
-## How to write
-
-Subject: `GEO Pro — <your domain> — <skill name>`
-
-Attach the Stripe receipt. Paste the skill output or the error, not a
-screenshot of the whole IDE. If the question is “how do I start,” read
-`commercial/INSTALL.md` first — that is not a clarification round.
+If you would rather have the work done for you, that is a separate paid service:
+https://midnightdev.dev/services.
 
 ## Updates
 
-When a new zip exists, email support@midnightdev.dev with the original
-receipt and the version you have. Delivery is by email (the GitHub repo
-is private). The 12-month window does not extend the license grant in
-`LICENSE-COMMERCIAL.md`; it only covers pack-file updates.
+New versions appear at
+https://github.com/abouchard11/midnight-seo-skills/releases. Download the newest
+zip, or run `npx github:abouchard11/geo-pro update`.

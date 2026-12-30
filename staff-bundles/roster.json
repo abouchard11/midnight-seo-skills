@@ -1,6 +1,6 @@
 {
   "pack": "Midnight GEO Pro Pack",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "generated_by": "scripts/generate-staff.mjs",
   "rule": "every operating skill assigned to exactly one specialist",
   "counts": {
