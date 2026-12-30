@@ -1,8 +1,8 @@
 # GSC Export — All Active Sites
 
-> **[raw evidence — unpolished]** 2026-08-07 pull notes. Buyer chapter is
+> **[raw evidence — unpolished]** 2026-08-07 pull notes. The readable version is
 > `../README.md`. Property names and metrics stay. Ignore internal map-path
-> remarks; they are operator scratch, not a buyer deliverable.
+> remarks; they are operator scratch.
 
 # GSC Export — All Active Sites
 

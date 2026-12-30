@@ -4,27 +4,28 @@
 
 Built and maintained by [Alex Bouchard](https://github.com/abouchard11) ([MidnightDev](https://midnightdev.dev)). Extracted from the skill set I run daily against my own portfolio; the working examples use Houston as the metro because that is where I operate. Swap in your own market via the configuration described below.
 
-## Commercial license — $99 one-time
+## Free, under Apache-2.0
 
-Public clone is **not** a license. `LICENSE` is proprietary: no commercial use, redistribution, or client work without a paid grant.
+This repository is the Midnight GEO Pro Pack, and it is free. Use it at work, change it, share it, and keep the [Apache License 2.0](LICENSE) text with any copy you pass on.
 
-**Midnight GEO Pro Pack** is the paid grant: 16 GEO/SEO + operating-discipline skills + `seo-references` + the bundled `ai-citation-patterns` research + named staff bundles (eight specialists + a chief, Hermes / Grok) + a single-seat commercial license.
+Install it with one command. You need Node 18 or newer and git:
 
-[**Buy commercial license — $99**](https://buy.stripe.com/00w28r4Ei8lLdH8bYY08g04)
+```bash
+npx github:abouchard11/geo-pro install
+```
 
-After payment Stripe emails a receipt (that is the license) and redirects you to the GitHub release zip. No waiting on a human.
+Or [download the zip](https://github.com/abouchard11/midnight-seo-skills/releases/latest/download/midnight-geo-pro.zip) and follow [INSTALL.md](INSTALL.md).
 
-Checkout is **live** — real payments accepted, card charged on completion. The Stripe receipt is the license; the download follows from the GitHub release.
+What is inside:
 
-| | |
-|---|---|
-| Price | $99 USD, one-time, one seat |
-| Checkout | Stripe Payment Link (promo codes off) |
-| Fulfillment | automatic — [release zip](https://github.com/abouchard11/midnight-seo-skills/releases/latest) + [install notes](commercial/INSTALL.md) |
-| Terms | [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) |
-| Buyer path | [commercial/BUYER-JOURNEY.md](commercial/BUYER-JOURNEY.md) |
+- 16 skills: 15 for SEO and AI search, plus `agent-flywheel`, a working method for running a team of agents
+- `seo-references`, the shared notes the skills read
+- a ready-made staff of eight specialists and a chief for Hermes or Grok: [staff-bundles/STAFF.md](staff-bundles/STAFF.md)
+- a worked audit of 18 real sites: [operator-evidence/README.md](operator-evidence/README.md)
+- a script that lists the web searches ChatGPT ran in a saved conversation: [chatgpt-probe-harness/PROTOCOL.md](chatgpt-probe-harness/PROTOCOL.md)
+- in the zip only, the [ai-citation-patterns](https://github.com/abouchard11/ai-citation-patterns) research, which keeps its own license, CC BY 4.0
 
-A seat is one person. Extra practitioners = extra licenses. No ranking or citation guarantees.
+The pack comes as is, with no promise of rankings, traffic or citations. For help, see [SUPPORT.md](SUPPORT.md).
 
 ## Skills
 
@@ -45,11 +46,12 @@ A seat is one person. Extra practitioners = extra licenses. No ranking or citati
 | `whale` | New-domain discovery: exact-match local-service domains validated with real volume and CPC data |
 | `map-flap` | Google Map Pack strategy for local sub-markets: GBP optimization plus a geo-grid attack plan |
 | `ga4` | GA4 telemetry: money events plus identifiable AI-referral clicks; keeps human-session analytics separate from crawler/log evidence |
-| `seo-references` | Shared methodology core, MCP data-pull patterns, dated source notes, GEO gap memos, fan-out diagnostic, and Graphiti episode drafts |
+| `agent-flywheel` | Working method for running a team of agents on a campaign: plan first, hand out self-contained task cards, review in rounds until the work settles |
+| `seo-references` | Not a skill. Shared methodology core, MCP data-pull patterns, dated source notes, GEO gap memos, fan-out diagnostic, and Graphiti episode drafts |
 
 ## Install
 
-Copy each directory under `skills/` into `~/.claude/skills/`:
+The [installer](https://github.com/abouchard11/geo-pro) does this for you. By hand, copy each directory under `skills/` into `~/.claude/skills/`:
 
 ```bash
 cp -R skills/* ~/.claude/skills/
@@ -80,11 +82,11 @@ Graphiti: playbooks save per the Output Protocol in `core.md`. Suite-level metho
 
 ## Credits
 
-Parts of the bottom-of-funnel approach were informed by Edward Sturm's publicly taught Compact Keywords framework ([edwardsturm.com](https://edwardsturm.com)). Dated operator notes from specific Aug 2026 shorts live in `skills/seo-references/sturm-shorts.md` and are executed by `/geo`, `/aeo`, and `/preferred-source`. The 2026-08-31 gap memo records what public GEO advice was rejected. The skill engineering, tool orchestration, and deliverable formats are original work.
+Parts of the bottom-of-funnel approach were informed by Edward Sturm's publicly taught Compact Keywords framework ([edwardsturm.com](https://edwardsturm.com)). Dated operator notes from specific Aug 2026 shorts live in `skills/seo-references/sturm-shorts.md` and are executed by `/geo`, `/aeo`, and `/preferred-source`. The 2026-08-31 gap memo records what public GEO advice was rejected. The `agent-flywheel` skill adapts the method in Jeffrey Emanuel's public [Agent Flywheel guide](https://agent-flywheel.com/complete-guide), rewritten here for SEO work. The skill engineering, tool orchestration, and deliverable formats are original work.
 
-## Rights
+## License
 
-**Proprietary — all rights reserved. No license is granted by viewing or cloning this repository.** See [LICENSE](LICENSE). Paid single-seat commercial use: [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) after a $99 Stripe purchase.
+Copyright 2026 Alex Bouchard. Released under the [Apache License 2.0](LICENSE). The `ai-citation-patterns` research in the release zip is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 

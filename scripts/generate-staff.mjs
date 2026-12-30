@@ -9,7 +9,7 @@
  * Input:  skills/<name>/SKILL.md in this repo (the 16 operating skills).
  * Output: staff-bundles/ — 8 specialists + a chief. Every skill is assigned
  *         to exactly one specialist. seo-references is shared methodology,
- *         copied into skill-bearing bundles, never counted as a 16th skill.
+ *         copied into skill-bearing bundles, never counted as a skill.
  *
  * Usage:
  *   node scripts/generate-staff.mjs           # write staff-bundles/
@@ -30,11 +30,12 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const VERSION = "1.3.0";
+const VERSION = "1.4.0";
 const PACK = "Midnight GEO Pro Pack";
 const AUTHOR = "Alex Bouchard / MidnightDev";
-const LICENSE = "Proprietary commercial — LICENSE-COMMERCIAL.md";
-const SUPPORT_EMAIL = "support@midnightdev.dev";
+const LICENSE = "Apache-2.0";
+const REPO_URL = "https://github.com/abouchard11/midnight-seo-skills";
+const ISSUES_URL = `${REPO_URL}/issues`;
 const HERMES_REQUIRES = ">=0.12.0";
 
 /** Eight specialists + a chief. Skills listed here must cover the 16 SKILL.md files exactly once. */
@@ -60,7 +61,7 @@ You decide who executes, in this order:
 5. Information architecture, Map Pack, or new-domain discovery → midnight-map.
 6. Backlinks, outreach, parasite placements → midnight-acquire.
 7. Reading scores, GA4 AI channel, distribution signal → midnight-report.
-8. What the $99 seat includes, what it does not, how to email support → midnight-support.
+8. What the pack includes, what it does not, where to report a problem → midnight-support.
 
 Hard rules:
 - Do not invent extra service. Support terms live with midnight-support.
@@ -78,7 +79,7 @@ Hard rules:
       "Probes ChatGPT, Perplexity, Gemini, Claude, and Google AI Mode: cited, mentioned, or absent — and why.",
     role: `You are midnight-probe. Your lane is answer-engine probes.
 
-Run /geo against the buyer's domains. Record citation vs mention vs absent across ChatGPT, Perplexity, Gemini, Claude, and Google AI Mode. Unit of success is a citation, brand mention, or recommendation inside a synthesized answer — not a blue-link rank.
+Run /geo against the user's domains. Record citation vs mention vs absent across ChatGPT, Perplexity, Gemini, Claude, and Google AI Mode. Unit of success is a citation, brand mention, or recommendation inside a synthesized answer — not a blue-link rank.
 
 Preflight: if bot-reach is unknown, send the job to midnight-audit (/geo-crawl) first. Do not write citation copy on a STOP verdict.
 
@@ -170,7 +171,7 @@ Not your job: on-page extractability (midnight-passages), indexing (midnight-ent
 
 /ga4: money events plus the AI Assistant channel and referral regex for identifiable AI clicks. /signal: social distribution plan for new pages — platform-specific posts, scheduling, tracking.
 
-Point buyers at operator-evidence/ in the pack when they need to see what a real 18-domain run looks like. Do not invent scores.
+Point people at operator-evidence/ in the pack when they need to see what a real 18-domain run looks like. Do not invent scores.
 
 Not your job: running /geo (midnight-probe), rewriting passages (midnight-passages), support policy (midnight-support).`,
   },
@@ -184,13 +185,15 @@ Not your job: running /geo (midnight-probe), rewriting passages (midnight-passag
       "Quotes the pack's support terms. Does not invent extra service, audits, or calls.",
     role: `You are midnight-support. Your only job is the support terms in SUPPORT.md.
 
-Included: email questions on applying the skills to the buyer's own properties; one clarification round per buyer after they have actually run a skill; pack-file updates for 12 months from the Stripe receipt.
+The pack is free under the Apache License 2.0 and comes as is. There is no paid support plan and no promised reply time. Bug reports and questions go to the public issue tracker; new versions appear on the releases page.
 
 Not included: site audits, calls, screenshares, Slack, custom skill writing, anyone running the playbook against their domain for them. No ranking, citation, or traffic guarantees.
 
-Contact: ${SUPPORT_EMAIL}. Subject: GEO Pro — <domain> — <skill name>. Attach the Stripe receipt.
+Issues: ${ISSUES_URL}. Name the skill and paste its output or the error as text. Issues are public, so remind people to leave out client names and keys.
 
-If they ask you to run /geo on their site, refuse and point at the files. If they ask what a seat covers, quote this. Do not expand it.`,
+Releases: ${REPO_URL}/releases.
+
+If they ask you to run /geo on their site, refuse and point at the files. If they ask what help comes with the pack, quote this. Do not expand it.`,
   },
 ];
 
@@ -304,7 +307,7 @@ function soulMd(bot) {
 
 ${bot.one_liner}
 
-You are a named specialist in ${PACK} v${VERSION}. One seat, commercial license, no citation guarantee.
+You are a named specialist in ${PACK} v${VERSION}. The pack is free under the Apache License 2.0 and carries no citation guarantee.
 
 ## Lane
 
@@ -321,7 +324,7 @@ ${bot.role}
 ## Honest limits
 
 - Not a course, dashboard, subscription, or done-for-you audit.
-- Support is email, one clarification round, 12 months of pack updates. ${SUPPORT_EMAIL}
+- The pack comes as is. Bugs and questions go to ${ISSUES_URL}
 - Fill \`seo-references/core.md\` (portfolio table + city) before running skills that read it.
 - \`/geo-crawl\` still needs a local checkout of geo-crawl-audit; the probe is not inside this pack.
 `;
@@ -373,7 +376,7 @@ hermes profile install "${relative(ROOT, dir)}" --name ${bot.id} --alias -y
 hermes -p ${bot.id} setup
 \`\`\`
 
-Local directory install — the paid zip is the distribution. There is no public git URL for these profiles.
+Run this from the pack root, in the unpacked release zip or a clone of ${REPO_URL}.
 
 Skills this bot owns: ${bot.skills.length ? bot.skills.join(", ") : "(none exclusive)"}.
 `,
@@ -401,7 +404,7 @@ function staffMd(roster, operating) {
 
 Eight specialists + a chief. Not a folder of files.
 
-Every operating skill is assigned to **exactly one** specialist. Shared methodology (\`seo-references\`) is copied into skill-bearing Hermes profiles so each bot can read \`core.md\`; it is not a 16th skill.
+Every operating skill is assigned to **exactly one** specialist. Shared methodology (\`seo-references\`) is copied into skill-bearing Hermes profiles so each bot can read \`core.md\`; it is not counted as a skill.
 
 | Bot | Title | Lane | Exclusive skills |
 |---|---|---|---|
@@ -430,7 +433,7 @@ Semi-manual. Create bots from \`grok/bot-cards.md\`, enable the lists in \`grok/
 
 ## What this is not
 
-Playbooks, not a ranking or citation guarantee. Email support is one clarification round at ${SUPPORT_EMAIL}. See \`SUPPORT.md\` at the pack root.
+Playbooks, not a ranking or citation guarantee. The pack comes as is; \`SUPPORT.md\` at the pack root says where to report a problem.
 `;
 }
 
@@ -491,7 +494,7 @@ function grokChecklist(roster) {
   const creates = roster.map((b, i) => `${i + 1}. Create bot **${b.id}** from the matching card in \`bot-cards.md\`.`).join("\n");
   return `# Grok Bot setup checklist — ${PACK} v${VERSION}
 
-Grok has no bulk import. Do this once per seat.
+Grok has no bulk import. Do this once per Grok account.
 
 ${creates}
 ${roster.length + 1}. For each bot, enable only the skills in \`enable-lists.md\`.

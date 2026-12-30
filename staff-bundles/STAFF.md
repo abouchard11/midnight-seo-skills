@@ -1,8 +1,8 @@
-# Midnight GEO Pro Pack v1.3.0 — named staff
+# Midnight GEO Pro Pack v1.4.0 — named staff
 
 Eight specialists + a chief. Not a folder of files.
 
-Every operating skill is assigned to **exactly one** specialist. Shared methodology (`seo-references`) is copied into skill-bearing Hermes profiles so each bot can read `core.md`; it is not a 16th skill.
+Every operating skill is assigned to **exactly one** specialist. Shared methodology (`seo-references`) is copied into skill-bearing Hermes profiles so each bot can read `core.md`; it is not counted as a skill.
 
 | Bot | Title | Lane | Exclusive skills |
 |---|---|---|---|
@@ -39,4 +39,4 @@ Semi-manual. Create bots from `grok/bot-cards.md`, enable the lists in `grok/ena
 
 ## What this is not
 
-Playbooks, not a ranking or citation guarantee. Email support is one clarification round at support@midnightdev.dev. See `SUPPORT.md` at the pack root.
+Playbooks, not a ranking or citation guarantee. The pack comes as is; `SUPPORT.md` at the pack root says where to report a problem.

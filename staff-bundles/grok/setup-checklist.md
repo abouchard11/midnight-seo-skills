@@ -1,6 +1,6 @@
-# Grok Bot setup checklist — Midnight GEO Pro Pack v1.3.0
+# Grok Bot setup checklist — Midnight GEO Pro Pack v1.4.0
 
-Grok has no bulk import. Do this once per seat.
+Grok has no bulk import. Do this once per Grok account.
 
 1. Create bot **midnight-chief** from the matching card in `bot-cards.md`.
 2. Create bot **midnight-probe** from the matching card in `bot-cards.md`.

@@ -82,3 +82,7 @@ Work too small for a card but too large to trust to memory: write a durable chec
 ## Honest constraints
 
 No outcomes are guaranteed — not rankings, citations, traffic, or convergence speed. This is a working discipline, not a promise. Iteration costs tokens and time; the method spends them where they are cheapest (planning) instead of where they are dearest (rework).
+
+## Source
+
+The method follows Jeffrey Emanuel's public [Agent Flywheel guide](https://agent-flywheel.com/complete-guide), rewritten here for GEO/SEO work and the Midnight staff.

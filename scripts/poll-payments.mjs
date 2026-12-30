@@ -1,5 +1,8 @@
 #!/usr/bin/env node
 /**
+ * RETIRED. The pack has been free since v1.4.0 (2026-12-30), nothing is sold,
+ * and no job runs this script. It is kept as a record of how delivery worked.
+ *
  * Poll Stripe Checkout Sessions (READ-ONLY) and email GEO Pro Pack delivery.
  *
  *   node scripts/poll-payments.mjs            # dry-run (default)
